@@ -1,12 +1,6 @@
-# Railway will set PORT automatically
-# Set these in Railway dashboard:
-# JWT_SECRET=<your-random-secret>
-# NODE_ENV=production
-# DB_PATH=/app/data/taskflow.db
+[build]
+buildCommand = "npm run build"
 
 [deploy]
 startCommand = "NODE_ENV=production node server/index.js"
 healthcheckPath = "/api/health"
-healthcheckTimeout = 30
-restartPolicyType = "ON_FAILURE"
-restartPolicyMaxRetries = 5
